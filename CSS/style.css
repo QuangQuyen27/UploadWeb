@@ -1,0 +1,406 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* Container layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Topbar */
+.topbar {
+  background-color: #031a2f; /* xanh đậm gần đen */
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 0;
+}
+.topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.topbar-left span {
+  margin-right: 20px;
+  color: #fff;
+}
+.topbar-left i {
+  color: #ff3e2f; /* icon màu cam */
+  margin-right: 6px;
+}
+.topbar-right a {
+  margin-left: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.topbar-right a:hover {
+  color: #ff3e2f; /* hover chuyển sang màu cam */
+}
+
+
+/* Header */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+.logo img {
+  height: 32px;
+}
+.nav a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+.nav a:hover {
+  color: #ff3e2f;
+  border-bottom: 2px solid #ff3e2f;
+  padding-bottom: 4px; /* tạo khoảng cách giữa chữ và gạch */
+}
+.auth-buttons a {
+  margin-left: 12px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.auth-buttons .login {
+  color: #ff3e2f;
+  border: 1px solid #ff3e2f;
+}
+.auth-buttons .signup {
+  background: #ff3e2f;
+  color: #fff;
+}
+
+/* Breadcrumb */
+.blog-banner {
+  background-color: #f9f9fb;
+  padding: 100px 0;
+  position: relative; /* cho phép phần tử con dùng absolute */
+}
+
+.blog-banner .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.blog-banner h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #001e2b;
+}
+
+.breadcrumb-wrapper {
+  position: relative; /* để home-icon dùng absolute dựa trên nó */
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #001e2b;
+  font-size: 16px;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #001e2b;
+  font-weight: 500;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb span {
+  font-weight: 500;
+}
+
+/* Icon lục giác nhỏ */
+.hexagon-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Icon ngôi nhà lớn bên phải, không ảnh hưởng layout */
+.home-icon {
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  right: 0;
+  top: 10%;
+  transform: translateY(-70%);
+  filter: grayscale(100%);
+}
+
+
+/* Main layout */
+.layout {
+  display: flex;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+/* Blog Left */
+.blog-left {
+  flex: 2;
+}
+.blog-main-img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+.blog-title {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+.blog-meta {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 20px;
+}
+.blog-meta span {
+  margin-right: 20px;
+}
+.blog-text {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  text-align: justify;
+}
+.podcast-box {
+  background-color: #ff3e2f;
+  color: #fff;
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-left: 20px;
+}
+.podcast-box p:first-of-type 
+{
+  font-size: 24px;
+}
+.podcast-box p:last-of-type 
+{
+  font-size: 18px;
+  line-height: 3.0;
+}
+/* Video section */
+.container1 {
+  display: flex;
+  align-items: flex-start;
+}
+
+.video-box {
+  width: 250px;
+  height: 300px;
+  background-color: #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.play-button {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.play-button::before {
+  content: "";
+  border-style: solid;
+  border-width: 8px 0 8px 14px;
+  border-color: transparent transparent transparent red;
+  margin-left: 3px;
+}
+
+.content {
+  margin-left: 40px;
+  max-width: 500px;
+}
+
+.content h2 {
+  margin-bottom: 20px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  background-color: #fff5f5;
+  border: 1px solid #ffe0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.icon::before {
+  content: "✓";
+  font-size: 12px;
+  color: red;
+}
+
+.icon.active {
+  background-color: #ff4d2d;
+  border: none;
+}
+
+.icon.active::before {
+  color: white;
+}
+/* Few trend */
+.container2 {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.tick-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.tick-list li {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* Vòng tròn cam */
+.tick-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #ff5722;
+}
+
+/* Dấu tick */
+.tick-list li::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 10px;
+  width: 6px;
+  height: 10px;
+  border: solid #ff5722;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+/* Quote */
+.blog-quote {
+  background: #ff3e2f;
+  color: #fff;
+  padding: 20px;
+  font-style: italic;
+  margin: 20px 0;
+}
+.tags {
+  margin: 20px 0;
+}
+.tag {
+  background: #eee;
+  color: #333;
+  padding: 5px 12px;
+  margin-right: 10px;
+  display: inline-block;
+  border-radius: 20px;
+}
+.comment {
+  background: #f5f5f5;
+  padding: 15px;
+  margin: 10px 0;
+}
+.reply-form {
+  margin-top: 20px;
+}
+.reply-form input,
+.reply-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+}
+.reply-form button {
+  background: #ff3e2f;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.blog-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
+}
+
+.meta-icon {
+  width: 16px;
+  height: 16px;
+  color: #ff5a3c;
+}
+.blog-meta span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+}
+
+/* Thêm dấu | sau mỗi span, trừ span cuối cùng */
+.blog-meta span::after {
+  content: "|";
+  color: #8C8C8C; /* màu xám nhạt */
+  margin-left: 12px; /* khoảng cách giữa text và dấu | */
+}
+
+/* Ẩn dấu | ở phần tử cuối cùng */
+.blog-meta span:last-child::after {
+  content: "";
+}
+
+
